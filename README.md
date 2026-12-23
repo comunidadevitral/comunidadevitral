@@ -71,6 +71,7 @@ Tema claro como padrão, fundo papel quente, mesmo com o aparelho em modo escuro
 - `assets/css/` — tokens e design system em CSS.
 - `assets/` — fotos reais e arquivos visuais, a receber da captura de domingo, sempre com autorização de imagem, especialmente de menores.
 - `docs/` — proposta, MDMP, design system, decisão de páginas e análise.
+- `docs/operacao-e-publicacao.md` — como atualizar e publicar sem quebrar links, domínio e identidade.
 - `_redirects` — endereços limpos das páginas profundas.
 - `robots.txt` e `sitemap.xml` — busca e compartilhamento.
 
