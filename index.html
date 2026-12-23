@@ -3,10 +3,9 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-<meta name="color-scheme" content="light dark" />
+<meta name="color-scheme" content="light" />
 <meta name="description" content="Comunidade Vitral — comunidade cristã em São José do Rio Preto. Cansado de fingir? Puxe uma cadeira. Domingos às 10h, café a partir das 9h30." />
-<meta name="theme-color" media="(prefers-color-scheme: light)" content="#0b2e38" />
-<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#081f26" />
+<meta name="theme-color" content="#F7F3EA" />
 <meta property="og:type" content="website" />
 <meta property="og:locale" content="pt_BR" />
 <meta property="og:title" content="Comunidade Vitral — Cansado de fingir? Puxe uma cadeira." />
@@ -27,9 +26,9 @@
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,500&family=Public+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
 <style>
   :root{
-    color-scheme:light dark;
+    color-scheme:light;
     --petroleo:#0e4a5a; --petroleo-fundo:#0b2e38; --verde:#4e7e7a; --verde-claro:#88aa96;
-    --bg:#fbfaf7; --surface:#ffffff; --surface-2:#eef3ee; --ink:#14201f; --ink-2:#42544f;
+    --bg:#F7F3EA; --surface:#fffefa; --surface-2:#ecefe4; --ink:#14201f; --ink-2:#42544f;
     --line:#d9e2da; --btn-bg:#0e4a5a; --btn-ink:#ffffff; --btn-hover:#0b2e38;
     --accent:#0e4a5a; --focus:#b7791f; --dark-bg:#0b2e38; --dark-ink:#f2f6f1; --dark-2:#cfe0d4;
     --grad:linear-gradient(120deg,#0e4a5a,#88aa96);
@@ -40,17 +39,8 @@
     --shadow-lg:0 24px 60px rgba(11,46,56,.20);
     --ease:cubic-bezier(.22,.61,.36,1); --header-h:72px;
   }
-  @media (prefers-color-scheme:dark){
-    :root{
-      --bg:#0d1b1e; --surface:#14272b; --surface-2:#1a3033; --ink:#eef4ef; --ink-2:#b9cdc2;
-      --line:#2b454a; --btn-bg:#a8c8b2; --btn-ink:#0b2e38; --btn-hover:#c4dccb;
-      --accent:#a8c8b2; --focus:#e9b44c; --dark-bg:#081f26; --dark-ink:#f2f6f1; --dark-2:#cfe0d4;
-      --shadow-sm:0 1px 2px rgba(0,0,0,.35); --shadow-md:0 14px 34px rgba(0,0,0,.35);
-      --shadow-lg:0 24px 60px rgba(0,0,0,.5);
-    }
-  }
   *{box-sizing:border-box}
-  html{scroll-behavior:smooth}
+  html{scroll-behavior:smooth;background:#F7F3EA}
   @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
   body{margin:0;background:var(--bg);color:var(--ink);
     font-family:"Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
@@ -142,11 +132,11 @@
   .photo-frame figcaption::before{content:"";flex:none;width:26px;height:3px;border-radius:2px;background:var(--grad)}
   figcaption{font-size:.85rem;color:var(--ink-2);margin-top:10px}
 
-  .values{background:var(--dark-bg);color:var(--dark-ink)}
+  .values{background:var(--surface);color:var(--ink);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
   .values .wrap{display:grid;gap:22px;padding-top:38px;padding-bottom:38px}
   @media(min-width:860px){.values .wrap{grid-template-columns:repeat(3,1fr);gap:36px}}
-  .values h2{font-size:1.5rem;margin-bottom:6px}
-  .values p{color:var(--dark-2)}
+  .values h2{font-size:1.5rem;margin-bottom:6px;color:var(--petroleo)}
+  .values p{color:var(--ink-2)}
 
   section{padding:68px 0;scroll-margin-top:84px}
   @media(min-width:960px){section{padding:92px 0}}
@@ -236,7 +226,6 @@
   .closing .ref{margin-top:26px;font-size:.95rem;color:var(--verde-claro)}
 
   footer{background:var(--petroleo-fundo);color:#cfe0d4;padding:56px 0 40px;font-size:.98rem}
-  @media (prefers-color-scheme:dark){footer{background:#06181d}}
   .foot-grid{display:grid;gap:36px}
   @media(min-width:860px){.foot-grid{grid-template-columns:1.2fr 1fr 1fr}}
   footer h3{color:#fff;font-size:1.15rem;margin-bottom:12px}
