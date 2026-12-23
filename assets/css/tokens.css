@@ -1,0 +1,16 @@
+:root{
+  --vitral-950:#0B2E38; --vitral-900:#0E4A5A; --vitral-700:#166073;
+  --vitral-500:#4E7E7A; --vitral-300:#88AA96; --vitral-100:#DCE9DF;
+  --vitral-50:#EAF1EC; --paper:#F7F3EA; --surface:#FFFFFF;
+  --ink:#0B2E38; --ink-2:#33565F; --luz-500:#E9B44C; --luz-700:#8A5A12;
+  --terra-700:#7A3B2E; --line:#D8E2DC;
+  --gradient-vitral:linear-gradient(135deg,#166073,#88AA96);
+  --radius-sm:10px; --radius-md:16px; --radius-lg:24px;
+  --shadow-sm:0 2px 10px rgba(11,46,56,.08);
+  --shadow-md:0 12px 32px rgba(11,46,56,.14);
+  --space-1:4px; --space-2:8px; --space-3:12px; --space-4:16px;
+  --space-6:24px; --space-8:32px; --space-12:48px; --space-16:64px;
+  --container:1200px; --touch:48px;
+  --font-display:"Fraunces",Georgia,serif;
+  --font-body:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+}

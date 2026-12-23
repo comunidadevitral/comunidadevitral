@@ -1,0 +1,13 @@
+@import url("./tokens.css");
+*{box-sizing:border-box} body{margin:0;font-family:var(--font-body);color:var(--ink);background:var(--paper);line-height:1.6}
+h1,h2,h3{font-family:var(--font-display);line-height:1.12;color:var(--vitral-950)}
+a{color:var(--vitral-700)} a:focus-visible,button:focus-visible{outline:3px solid var(--luz-500);outline-offset:3px}
+.container{max-width:var(--container);margin-inline:auto;padding-inline:var(--space-6)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:var(--touch);padding:0 var(--space-6);border-radius:999px;font-weight:700;text-decoration:none}
+.btn-primary{background:var(--vitral-700);color:#fff}.btn-primary:hover{background:var(--vitral-900)}
+.btn-cream{background:var(--paper);color:var(--vitral-950)}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-md);box-shadow:var(--shadow-sm);padding:var(--space-6)}
+.photo-frame{aspect-ratio:16/10;overflow:hidden;border-radius:var(--radius-lg);box-shadow:var(--shadow-md)}
+.photo-frame img{width:100%;height:100%;object-fit:cover;display:block}
+.gradient-line{height:4px;background:var(--gradient-vitral);border-radius:999px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
