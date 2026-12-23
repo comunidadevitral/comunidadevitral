@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://comunidadevitral.com.br/sitemap.xml
